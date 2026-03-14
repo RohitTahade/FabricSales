@@ -8,9 +8,6 @@ This project demonstrates how to build a full data engineering pipeline using **
 --Build Datawarehouse on top of Lakehouse 
 - Data modeling and visualization with Power BI
 
-🎥 **Full Video Walkthrough:**  
-[Watch on YouTube](https://www.youtube.com/watch?v=tBkvwY1ShA0&t=4893s)
-
 ---
 
 ## 🧰 Tools & Services
